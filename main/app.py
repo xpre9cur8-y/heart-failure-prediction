@@ -74,10 +74,12 @@ if card["sklearn_version"] != sklearn.__version__:
 # ------------------------------------------------------------------ Title card
 
 col1, col2 = st.columns([1, 10], vertical_alignment="center")
+img_path = Path(__file__).parent / "imgs" / "heart.png"
+#st.image(str(img_path), width=60)
 
 with col1:
     # Replace with your local path or image URL
-    st.image("imgs/heart.png", width=60) 
+    st.image(str(img_path), width=60)
 
 with col2:
     st.title("Heart Disease Risk Estimator")
