@@ -4,6 +4,8 @@ An end-to-end analysis of 918 patient records to find which clinical measurement
 
 **Headline result:** a tuned Random Forest identified about **91% of patients with heart disease** on 184 unseen patients (accuracy 88%, ROC-AUC 0.935), against a 55% majority-class baseline.
 
+For end users, hosted on streamlit: https://xy-heart-failure-prediction.streamlit.app
+
 ---
 
 ## Contents
