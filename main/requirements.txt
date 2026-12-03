@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+numpy
+joblib
+matplotlib
+# IMPORTANT: pin to the version printed by train_model.py, e.g. scikit-learn==1.7.2
+scikit-learn==1.9.1
